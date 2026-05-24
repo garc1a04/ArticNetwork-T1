@@ -30,17 +30,20 @@ public class Main {
 
 			 EdgeWeightedGraph graph = grafo(input,qtd_postos);
 			 KruskalMST kruskal = new KruskalMST(graph);
+
 			 int contador = 0;
 			 for (Edge e : kruskal.edges()) {
 				 if((qtd_postos - satelites) - 1 == contador) {
 					 System.out.printf("%.2f\n",e.weight());
 				 }
+
 				 contador++;
 			}
+
 		 }
 	 }
 	 
-	 public static EdgeWeightedGraph grafo(Scanner input,int qtd_postos) {
+	 public static EdgeWeightedGraph grafo(Scanner input, int qtd_postos) {
 		 EdgeWeightedGraph graph = new EdgeWeightedGraph(qtd_postos);
 		 ArrayList<ArrayList<Integer>> coords = new ArrayList<ArrayList<Integer>>(qtd_postos);
 		 
