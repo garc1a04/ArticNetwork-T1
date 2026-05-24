@@ -121,4 +121,4 @@ Dado que **V ≤ 500** segundo o enunciado, o número máximo de arestas é **E 
 
 ![Accepted](evidencias/Captura%20de%20tela%202026-05-22%20194934.png)
 
-PDF completo da submissão disponível em: [`evidencias/Submission 19734413 - Kattis, Kattis.pdf`](evidencias/Submission%2019734413%20-%20Kattis,%20Kattis.pdf)
+PDF completo da submissão disponível em: [`evidencias/Submission 19734413 - Kattis, Kattis.pdf`](evidencias/Submission%2019734413%20–%20Kattis%2C%20Kattis.pdf)
